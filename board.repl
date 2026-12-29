@@ -1,0 +1,8 @@
+ram: Memory.MappedMemory @ sysbus 0x10000
+    size: 0xff0000
+mailbox: Memory.MappedMemory @ sysbus 0x1000000
+    size: 0x50000
+cpu: CPU.RiscV32 @ sysbus
+    cpuType: "rv32imc_zicsr_zifencei"
+    PerformanceInMips: 100
+
