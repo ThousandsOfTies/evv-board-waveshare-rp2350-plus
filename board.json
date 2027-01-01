@@ -2,5 +2,10 @@
   "backend": "pico-sdk",
   "pico_board": "waveshare_rp2350_plus",
   "wokwi_part": "board-pi-pico-2",
-  "wokwi_gpio_prefix": "GP"
+  "wokwi_gpio_prefix": "GP",
+  "documentation": "README.md",
+  "pinout": {
+    "page": "https://www.waveshare.com/wiki/RP2350-Plus#Pinout_Definition",
+    "image": "https://www.waveshare.com/w/upload/3/3c/680px-RP2350-Plus-details-inter.jpg"
+  }
 }
